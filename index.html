@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Astoria Lead FMS (BDM, CRM & Showroom Executives)</title>
+<title>Astoria Lead FMS (Sales Executives, CRM & Showroom Executives)</title>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -360,9 +360,9 @@ td{padding:10px 12px;vertical-align:middle}
     <div class="l-role-label">Select Your Role</div>
     <div class="role-grid">
       <button class="role-btn" type="button" onclick="pickRole('owner',this)"><div class="role-check">✓</div><div class="role-icon">👑</div><div class="role-name">Owner</div></button>
-      <button class="role-btn" type="button" onclick="pickRole('bdm1',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">BDM 1</div></button>
-      <button class="role-btn" type="button" onclick="pickRole('bdm2',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">BDM 2</div></button>
-      <button class="role-btn" type="button" onclick="pickRole('bdm3',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">BDM 3</div></button>
+      <button class="role-btn" type="button" onclick="pickRole('bdm1',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">Sales Executive 1</div></button>
+      <button class="role-btn" type="button" onclick="pickRole('bdm2',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">Sales Executive 2</div></button>
+      <button class="role-btn" type="button" onclick="pickRole('bdm3',this)"><div class="role-check">✓</div><div class="role-icon">💼</div><div class="role-name">Sales Executive 3</div></button>
       <button class="role-btn" type="button" onclick="pickRole('crm',this)"><div class="role-check">✓</div><div class="role-icon">🎯</div><div class="role-name">CRM</div></button>
       <button class="role-btn" type="button" onclick="pickRole('pc',this)"><div class="role-check">✓</div><div class="role-icon">📋</div><div class="role-name">PC</div></button>
       <button class="role-btn" type="button" onclick="pickRole('se1',this)"><div class="role-check">✓</div><div class="role-icon">🏬</div><div class="role-name">Showroom Exec 1</div></button>
@@ -525,9 +525,9 @@ td{padding:10px 12px;vertical-align:middle}
             <select id="actDoerFilter" onchange="renderActivityLog()">
               <option value="All">All Roles</option>
               <option value="owner">👑 Owner</option>
-              <option value="bdm1">💼 BDM 1</option>
-              <option value="bdm2">💼 BDM 2</option>
-              <option value="bdm3">💼 BDM 3</option>
+              <option value="bdm1">💼 Sales Executive 1</option>
+              <option value="bdm2">💼 Sales Executive 2</option>
+              <option value="bdm3">💼 Sales Executive 3</option>
               <option value="crm">🎯 CRM</option>
               <option value="pc">📋 PC</option>
               <option value="se1">🏬 Showroom Exec 1</option>
@@ -868,7 +868,7 @@ var SUPABASE_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsI
 var API=SUPABASE_URL+'/rest/v1';
 var HEADERS={'Content-Type':'application/json','apikey':SUPABASE_KEY,'Authorization':'Bearer '+SUPABASE_KEY,'Prefer':'return=representation'};
 var PASSWORDS={owner:'Astoria@09',bdm1:'astoria@bdm1',bdm2:'astoria@bdm2',bdm3:'astoria@bdm3',crm:'astoria@crm',pc:'astoria@pc',se1:'astoria@se1',se2:'astoria@se2',se3:'astoria@se3'};
-var ROLE_LABELS={owner:'👑 Owner',bdm1:'💼 BDM 1',bdm2:'💼 BDM 2',bdm3:'💼 BDM 3',crm:'🎯 CRM',pc:'📋 PC',se1:'🏬 Showroom Exec 1',se2:'🏬 Showroom Exec 2',se3:'🏬 Showroom Exec 3'};
+var ROLE_LABELS={owner:'👑 Owner',bdm1:'💼 Sales Executive 1',bdm2:'💼 Sales Executive 2',bdm3:'💼 Sales Executive 3',crm:'🎯 CRM',pc:'📋 PC',se1:'🏬 Showroom Exec 1',se2:'🏬 Showroom Exec 2',se3:'🏬 Showroom Exec 3'};
 var READ_ONLY=['pc'];
 var leads=[],pcNotes={},activityLog=[],activeFilt='All',activePCFilt='all',editingId=null,viewingId=null,currentRole=null;
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
